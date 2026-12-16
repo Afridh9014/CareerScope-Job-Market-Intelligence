@@ -111,8 +111,7 @@ I assessed the raw data across seven quality dimensions (completeness, uniquenes
 - **Duplicates:** resolved to one row per job, with all cities and role categories preserved in bridge tables.
 - **Anonymous employers** ("Leading Client", "Top MNC" …) grouped as `Undisclosed Employer` so they don't distort company rankings.
 
-![Experience tier before and after cleaning](Images/Stage_4/s4_experience_tier_before_after.png)
-![Salary status after cleaning](Images/Stage_4/s4_salary_status.png)
+![Average salary: wrong vs correct calculation](Images/Stage_3/fig2_salary_mean.png)
 
 **Output files**
 
