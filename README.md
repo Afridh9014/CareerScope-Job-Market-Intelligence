@@ -84,7 +84,7 @@ I assessed the raw data across seven quality dimensions (completeness, uniquenes
 - **"Unpaid" internships stored as 10–18 LPA salaries.**
 - **Duplicate postings:** the same job was collected once for each city search.
 
-![Average salary: wrong vs correct calculation](Images/Stage_3/s3_average_salary_wrong_vs_correct.png)
+![Average salary: wrong vs correct calculation]("C:\Users\patha\OneDrive\Desktop\CareerScope_Data_Analyst_Project\Images\Stage_3\fig2_salary_mean.png")
 
 ---
 
