@@ -84,7 +84,7 @@ I assessed the raw data across seven quality dimensions (completeness, uniquenes
 - **"Unpaid" internships stored as 10–18 LPA salaries.**
 - **Duplicate postings:** the same job was collected once for each city search.
 
-![Average salary: wrong vs correct calculation]("C:\Users\patha\OneDrive\Desktop\CareerScope_Data_Analyst_Project\Images\Stage_3\fig2_salary_mean.png")
+![Average salary: wrong vs correct calculation](Images/Stage_3/fig2_salary_mean.png)
 
 ---
 
@@ -111,7 +111,7 @@ I assessed the raw data across seven quality dimensions (completeness, uniquenes
 - **Duplicates:** resolved to one row per job, with all cities and role categories preserved in bridge tables.
 - **Anonymous employers** ("Leading Client", "Top MNC" …) grouped as `Undisclosed Employer` so they don't distort company rankings.
 
-![Average salary: wrong vs correct calculation](Images/Stage_3/fig2_salary_mean.png)
+![Experience tier: before and after cleaning Salary status after cleaning](Images/Stage_4/fig2_tiers.png)
 
 **Output files**
 
